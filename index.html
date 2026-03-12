@@ -1,0 +1,1399 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Camisas de Seleções e Times | Copa do Mundo 2026</title>
+  <meta name="description" content="As melhores camisas de seleções e times do mundo. Camisas oficiais e retrô para Copa do Mundo 2026. Entrega para todo o Brasil.">
+  <meta name="keywords" content="camisas seleções, camisas times, copa do mundo 2026, camisa brasil, camisa argentina, futebol">
+  <meta property="og:title" content="Camisas de Seleções & Times | Copa 2026">
+  <meta property="og:description" content="Vista sua paixão. Camisas oficiais das maiores seleções e times do mundo.">
+  <meta property="og:type" content="website">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;600;700&family=Barlow:wght@300;400;500;600&family=Barlow+Condensed:wght@700;800;900&display=swap" rel="stylesheet">
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --green: #00C853;
+      --gold: #FFD600;
+      --dark: #0A0A0A;
+      --dark2: #111111;
+      --dark3: #1A1A1A;
+      --white: #F5F5F0;
+      --gray: #888;
+      --red: #E53935;
+    }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      background: var(--dark);
+      color: var(--white);
+      font-family: 'Barlow', sans-serif;
+      overflow-x: hidden;
+    }
+
+    /* ── SCROLLBAR ── */
+    ::-webkit-scrollbar { width: 4px; }
+    ::-webkit-scrollbar-track { background: var(--dark); }
+    ::-webkit-scrollbar-thumb { background: var(--green); }
+
+    /* ── ANNOUNCEMENT BAR ── */
+    .announcement {
+      background: var(--green);
+      color: var(--dark);
+      text-align: center;
+      padding: 10px;
+      font-family: 'Barlow Condensed', sans-serif;
+      font-weight: 700;
+      font-size: 14px;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      overflow: hidden;
+    }
+    .announcement-inner {
+      display: inline-flex;
+      animation: ticker 30s linear infinite;
+      white-space: nowrap;
+    }
+    .announcement span { margin: 0 40px; }
+    @keyframes ticker {
+      0% { transform: translateX(0); }
+      100% { transform: translateX(-50%); }
+    }
+
+    /* ── NAV ── */
+    nav {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(10,10,10,0.95);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid #1f1f1f;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 0 40px;
+      height: 70px;
+    }
+    .logo {
+      font-family: 'Barlow Condensed', sans-serif;
+      font-weight: 900;
+      font-size: 22px;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      line-height: 1;
+    }
+    .logo span { color: var(--green); }
+    .logo em { color: var(--gold); font-style: normal; }
+    .nav-links {
+      display: flex;
+      gap: 32px;
+      list-style: none;
+    }
+    .nav-links a {
+      color: var(--gray);
+      text-decoration: none;
+      font-size: 13px;
+      font-weight: 600;
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+      transition: color 0.2s;
+    }
+    .nav-links a:hover { color: var(--white); }
+    .nav-right {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+    }
+    .btn-cart {
+      background: var(--green);
+      color: var(--dark);
+      border: none;
+      padding: 10px 22px;
+      font-family: 'Barlow Condensed', sans-serif;
+      font-weight: 700;
+      font-size: 14px;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      cursor: pointer;
+      transition: all 0.2s;
+    }
+    .btn-cart:hover { background: var(--gold); }
+
+    /* ── HERO ── */
+    .hero {
+      position: relative;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: flex-start;
+      padding: 80px 80px 80px;
+      overflow: hidden;
+    }
+    .hero-bg {
+      position: absolute;
+      inset: 0;
+      background:
+        radial-gradient(ellipse 60% 80% at 80% 50%, rgba(0,200,83,0.08) 0%, transparent 60%),
+        radial-gradient(ellipse 40% 60% at 20% 80%, rgba(255,214,0,0.05) 0%, transparent 50%),
+        linear-gradient(180deg, #0A0A0A 0%, #111111 100%);
+    }
+    .hero-grid {
+      position: absolute;
+      inset: 0;
+      background-image:
+        linear-gradient(rgba(255,255,255,0.02) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(255,255,255,0.02) 1px, transparent 1px);
+      background-size: 60px 60px;
+    }
+    .hero-year {
+      position: absolute;
+      right: -20px;
+      top: 50%;
+      transform: translateY(-50%) rotate(90deg);
+      font-family: 'Barlow Condensed', sans-serif;
+      font-weight: 900;
+      font-size: 220px;
+      color: rgba(255,255,255,0.03);
+      letter-spacing: -10px;
+      pointer-events: none;
+      white-space: nowrap;
+    }
+    .hero-badge {
+      background: var(--green);
+      color: var(--dark);
+      font-family: 'Barlow Condensed', sans-serif;
+      font-weight: 800;
+      font-size: 12px;
+      letter-spacing: 3px;
+      text-transform: uppercase;
+      padding: 6px 14px;
+      display: inline-block;
+      margin-bottom: 28px;
+      animation: pulse 2s ease-in-out infinite;
+    }
+    @keyframes pulse {
+      0%, 100% { box-shadow: 0 0 0 0 rgba(0,200,83,0.4); }
+      50% { box-shadow: 0 0 0 8px rgba(0,200,83,0); }
+    }
+    .hero h1 {
+      font-family: 'Barlow Condensed', sans-serif;
+      font-weight: 900;
+      font-size: clamp(60px, 9vw, 130px);
+      line-height: 0.9;
+      text-transform: uppercase;
+      letter-spacing: -2px;
+      max-width: 800px;
+      position: relative;
+      z-index: 1;
+    }
+    .hero h1 .line2 { color: var(--green); }
+    .hero h1 .line3 { color: var(--gold); -webkit-text-stroke: 1px var(--gold); color: transparent; }
+    .hero-sub {
+      margin-top: 32px;
+      font-size: 17px;
+      color: var(--gray);
+      max-width: 480px;
+      line-height: 1.6;
+      position: relative;
+      z-index: 1;
+    }
+    .hero-ctas {
+      display: flex;
+      gap: 16px;
+      margin-top: 40px;
+      position: relative;
+      z-index: 1;
+    }
+    .btn-primary {
+      background: var(--green);
+      color: var(--dark);
+      padding: 16px 36px;
+      font-family: 'Barlow Condensed', sans-serif;
+      font-weight: 700;
+      font-size: 16px;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      text-decoration: none;
+      display: inline-block;
+      transition: all 0.2s;
+      border: 2px solid var(--green);
+    }
+    .btn-primary:hover { background: transparent; color: var(--green); }
+    .btn-secondary {
+      background: transparent;
+      color: var(--white);
+      padding: 16px 36px;
+      font-family: 'Barlow Condensed', sans-serif;
+      font-weight: 700;
+      font-size: 16px;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      text-decoration: none;
+      display: inline-block;
+      border: 2px solid #333;
+      transition: all 0.2s;
+    }
+    .btn-secondary:hover { border-color: var(--white); }
+    .hero-stats {
+      display: flex;
+      gap: 48px;
+      margin-top: 64px;
+      padding-top: 40px;
+      border-top: 1px solid #1f1f1f;
+      position: relative;
+      z-index: 1;
+    }
+    .stat-num {
+      font-family: 'Barlow Condensed', sans-serif;
+      font-weight: 900;
+      font-size: 40px;
+      color: var(--green);
+      line-height: 1;
+    }
+    .stat-label {
+      font-size: 12px;
+      color: var(--gray);
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      margin-top: 4px;
+    }
+
+    /* ── COPA SECTION ── */
+    .copa-banner {
+      background: linear-gradient(135deg, #FFD600 0%, #FF8F00 50%, #E53935 100%);
+      padding: 80px;
+      position: relative;
+      overflow: hidden;
+    }
+    .copa-banner::before {
+      content: 'COPA 2026';
+      position: absolute;
+      right: -40px;
+      top: 50%;
+      transform: translateY(-50%);
+      font-family: 'Barlow Condensed', sans-serif;
+      font-weight: 900;
+      font-size: 180px;
+      color: rgba(0,0,0,0.08);
+      letter-spacing: -8px;
+      white-space: nowrap;
+    }
+    .copa-inner {
+      max-width: 1400px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 60px;
+      align-items: center;
+    }
+    .copa-label {
+      font-family: 'Barlow Condensed', sans-serif;
+      font-weight: 800;
+      font-size: 12px;
+      letter-spacing: 4px;
+      text-transform: uppercase;
+      color: rgba(0,0,0,0.5);
+      margin-bottom: 16px;
+    }
+    .copa-title {
+      font-family: 'Barlow Condensed', sans-serif;
+      font-weight: 900;
+      font-size: clamp(48px, 6vw, 90px);
+      line-height: 0.9;
+      text-transform: uppercase;
+      color: var(--dark);
+      letter-spacing: -2px;
+    }
+    .copa-title span { color: #fff; -webkit-text-stroke: 2px var(--dark); }
+    .copa-desc {
+      margin-top: 24px;
+      font-size: 17px;
+      color: rgba(0,0,0,0.65);
+      line-height: 1.6;
+      max-width: 420px;
+    }
+    .copa-cta {
+      margin-top: 36px;
+      background: var(--dark);
+      color: var(--white);
+      padding: 16px 36px;
+      font-family: 'Barlow Condensed', sans-serif;
+      font-weight: 700;
+      font-size: 16px;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      text-decoration: none;
+      display: inline-block;
+      transition: all 0.2s;
+    }
+    .copa-cta:hover { background: #fff; color: var(--dark); }
+    .copa-flags {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 12px;
+    }
+    .flag-card {
+      background: rgba(0,0,0,0.15);
+      padding: 20px 12px;
+      text-align: center;
+      cursor: pointer;
+      transition: all 0.2s;
+      border: 2px solid transparent;
+    }
+    .flag-card:hover { background: rgba(0,0,0,0.3); border-color: rgba(0,0,0,0.3); transform: translateY(-4px); }
+    .flag-emoji { font-size: 40px; display: block; }
+    .flag-name {
+      font-family: 'Barlow Condensed', sans-serif;
+      font-weight: 700;
+      font-size: 13px;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      color: rgba(0,0,0,0.7);
+      margin-top: 8px;
+    }
+
+    /* ── SECTION TITLE ── */
+    .section-header {
+      max-width: 1400px;
+      margin: 0 auto;
+      padding: 80px 40px 48px;
+    }
+    .section-eyebrow {
+      font-family: 'Barlow Condensed', sans-serif;
+      font-weight: 700;
+      font-size: 12px;
+      letter-spacing: 4px;
+      text-transform: uppercase;
+      color: var(--green);
+      margin-bottom: 12px;
+    }
+    .section-title {
+      font-family: 'Barlow Condensed', sans-serif;
+      font-weight: 900;
+      font-size: clamp(36px, 5vw, 64px);
+      text-transform: uppercase;
+      line-height: 0.95;
+      letter-spacing: -1px;
+    }
+    .section-title .outline { -webkit-text-stroke: 1px var(--white); color: transparent; }
+
+    /* ── PRODUCT GRID ── */
+    .product-grid {
+      max-width: 1400px;
+      margin: 0 auto;
+      padding: 0 40px 80px;
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 24px;
+    }
+    .product-card {
+      background: var(--dark3);
+      position: relative;
+      overflow: hidden;
+      cursor: pointer;
+      transition: transform 0.3s;
+      border: 1px solid #1f1f1f;
+    }
+    .product-card:hover { transform: translateY(-6px); }
+    .product-card:hover .product-img-wrap::after { opacity: 1; }
+    .product-img-wrap {
+      position: relative;
+      aspect-ratio: 3/4;
+      background: linear-gradient(135deg, #1a1a1a, #222);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 100px;
+      overflow: hidden;
+    }
+    .product-img-wrap::after {
+      content: 'VER DETALHES';
+      position: absolute;
+      inset: 0;
+      background: rgba(0,200,83,0.85);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: 'Barlow Condensed', sans-serif;
+      font-weight: 700;
+      font-size: 14px;
+      letter-spacing: 3px;
+      text-transform: uppercase;
+      color: var(--dark);
+      opacity: 0;
+      transition: opacity 0.3s;
+    }
+    .product-badge {
+      position: absolute;
+      top: 12px;
+      left: 12px;
+      background: var(--red);
+      color: #fff;
+      font-family: 'Barlow Condensed', sans-serif;
+      font-weight: 800;
+      font-size: 11px;
+      letter-spacing: 1px;
+      padding: 4px 10px;
+      text-transform: uppercase;
+      z-index: 2;
+    }
+    .product-badge.copa { background: var(--gold); color: var(--dark); }
+    .product-badge.novo { background: var(--green); color: var(--dark); }
+    .product-info {
+      padding: 20px;
+    }
+    .product-country {
+      font-size: 11px;
+      color: var(--gray);
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      margin-bottom: 4px;
+    }
+    .product-name {
+      font-family: 'Barlow Condensed', sans-serif;
+      font-weight: 700;
+      font-size: 18px;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      line-height: 1.1;
+    }
+    .product-price-row {
+      display: flex;
+      align-items: baseline;
+      gap: 10px;
+      margin-top: 12px;
+    }
+    .product-price {
+      font-family: 'Barlow Condensed', sans-serif;
+      font-weight: 700;
+      font-size: 22px;
+      color: var(--green);
+    }
+    .product-old-price {
+      font-size: 14px;
+      color: var(--gray);
+      text-decoration: line-through;
+    }
+    .product-sizes {
+      display: flex;
+      gap: 6px;
+      margin-top: 12px;
+    }
+    .size-btn {
+      width: 32px;
+      height: 32px;
+      border: 1px solid #333;
+      background: transparent;
+      color: var(--gray);
+      font-size: 11px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.15s;
+      font-family: 'Barlow', sans-serif;
+    }
+    .size-btn:hover { border-color: var(--green); color: var(--green); }
+    .btn-add {
+      width: 100%;
+      margin-top: 14px;
+      background: var(--green);
+      color: var(--dark);
+      border: none;
+      padding: 12px;
+      font-family: 'Barlow Condensed', sans-serif;
+      font-weight: 700;
+      font-size: 14px;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      cursor: pointer;
+      transition: all 0.2s;
+    }
+    .btn-add:hover { background: var(--gold); }
+
+    /* ── BRANDS STRIP ── */
+    .brands-strip {
+      border-top: 1px solid #1f1f1f;
+      border-bottom: 1px solid #1f1f1f;
+      padding: 28px 40px;
+      display: flex;
+      align-items: center;
+      gap: 60px;
+      overflow: hidden;
+    }
+    .brands-label {
+      font-size: 11px;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      color: var(--gray);
+      white-space: nowrap;
+    }
+    .brands-logos {
+      display: flex;
+      gap: 60px;
+      animation: scroll 20s linear infinite;
+    }
+    .brand-logo {
+      font-family: 'Barlow Condensed', sans-serif;
+      font-weight: 900;
+      font-size: 20px;
+      letter-spacing: 3px;
+      color: #333;
+      text-transform: uppercase;
+      white-space: nowrap;
+      transition: color 0.2s;
+    }
+    .brand-logo:hover { color: var(--white); }
+    @keyframes scroll {
+      0% { transform: translateX(0); }
+      100% { transform: translateX(-50%); }
+    }
+
+    /* ── CATEGORIAS ── */
+    .categories {
+      max-width: 1400px;
+      margin: 0 auto;
+      padding: 80px 40px;
+      display: grid;
+      grid-template-columns: 2fr 1fr 1fr;
+      grid-template-rows: 280px 280px;
+      gap: 16px;
+    }
+    .cat-card {
+      position: relative;
+      overflow: hidden;
+      cursor: pointer;
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-end;
+      padding: 28px;
+    }
+    .cat-card:first-child { grid-row: 1 / 3; }
+    .cat-bg {
+      position: absolute;
+      inset: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 160px;
+      opacity: 0.2;
+      transition: transform 0.4s, opacity 0.4s;
+    }
+    .cat-card:hover .cat-bg { transform: scale(1.1); opacity: 0.3; }
+    .cat-card-1 { background: linear-gradient(135deg, #0D3B1F, #00C853); }
+    .cat-card-2 { background: linear-gradient(135deg, #1A1A2E, #4A90D9); }
+    .cat-card-3 { background: linear-gradient(135deg, #2D0A0A, #E53935); }
+    .cat-card-4 { background: linear-gradient(135deg, #1A1500, #FFD600); }
+    .cat-card-5 { background: linear-gradient(135deg, #0A0A2D, #7B1FA2); }
+    .cat-eyebrow {
+      font-size: 10px;
+      letter-spacing: 3px;
+      text-transform: uppercase;
+      color: rgba(255,255,255,0.6);
+      margin-bottom: 6px;
+      position: relative;
+      z-index: 1;
+    }
+    .cat-name {
+      font-family: 'Barlow Condensed', sans-serif;
+      font-weight: 900;
+      font-size: 28px;
+      text-transform: uppercase;
+      letter-spacing: -0.5px;
+      line-height: 1;
+      position: relative;
+      z-index: 1;
+    }
+    .cat-card:first-child .cat-name { font-size: 48px; }
+    .cat-arrow {
+      font-size: 24px;
+      margin-top: 12px;
+      position: relative;
+      z-index: 1;
+      display: inline-block;
+      transition: transform 0.2s;
+    }
+    .cat-card:hover .cat-arrow { transform: translateX(8px); }
+
+    /* ── TRUST BAND ── */
+    .trust-band {
+      background: var(--dark3);
+      border-top: 1px solid #1f1f1f;
+      padding: 48px 40px;
+    }
+    .trust-inner {
+      max-width: 1400px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 40px;
+    }
+    .trust-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 16px;
+    }
+    .trust-icon {
+      font-size: 28px;
+      flex-shrink: 0;
+    }
+    .trust-title {
+      font-family: 'Barlow Condensed', sans-serif;
+      font-weight: 700;
+      font-size: 15px;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      margin-bottom: 4px;
+    }
+    .trust-desc { font-size: 13px; color: var(--gray); line-height: 1.5; }
+
+    /* ── NEWSLETTER ── */
+    .newsletter {
+      background: var(--green);
+      padding: 80px 40px;
+      position: relative;
+      overflow: hidden;
+    }
+    .newsletter::before {
+      content: '%';
+      position: absolute;
+      right: 60px;
+      top: 50%;
+      transform: translateY(-50%);
+      font-family: 'Barlow Condensed', sans-serif;
+      font-weight: 900;
+      font-size: 400px;
+      color: rgba(0,0,0,0.06);
+      line-height: 1;
+    }
+    .newsletter-inner {
+      max-width: 700px;
+      margin: 0 auto;
+      text-align: center;
+      position: relative;
+      z-index: 1;
+    }
+    .newsletter h2 {
+      font-family: 'Barlow Condensed', sans-serif;
+      font-weight: 900;
+      font-size: clamp(36px, 5vw, 64px);
+      text-transform: uppercase;
+      color: var(--dark);
+      line-height: 0.95;
+      letter-spacing: -1px;
+    }
+    .newsletter p {
+      font-size: 16px;
+      color: rgba(0,0,0,0.65);
+      margin-top: 16px;
+      margin-bottom: 32px;
+    }
+    .newsletter-form {
+      display: flex;
+      gap: 0;
+      max-width: 500px;
+      margin: 0 auto;
+    }
+    .newsletter-form input {
+      flex: 1;
+      padding: 16px 20px;
+      border: none;
+      background: var(--dark);
+      color: var(--white);
+      font-family: 'Barlow', sans-serif;
+      font-size: 14px;
+      outline: none;
+    }
+    .newsletter-form input::placeholder { color: var(--gray); }
+    .newsletter-form button {
+      background: var(--dark);
+      color: var(--white);
+      border: none;
+      padding: 16px 28px;
+      font-family: 'Barlow Condensed', sans-serif;
+      font-weight: 700;
+      font-size: 14px;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      cursor: pointer;
+      white-space: nowrap;
+      transition: background 0.2s;
+    }
+    .newsletter-form button:hover { background: #111; }
+    .newsletter-small {
+      font-size: 12px;
+      color: rgba(0,0,0,0.5);
+      margin-top: 16px;
+    }
+
+    /* ── FOOTER ── */
+    footer {
+      background: var(--dark2);
+      border-top: 1px solid #1f1f1f;
+      padding: 64px 40px 32px;
+    }
+    .footer-grid {
+      max-width: 1400px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: 2fr 1fr 1fr 1fr;
+      gap: 48px;
+      padding-bottom: 48px;
+      border-bottom: 1px solid #1f1f1f;
+    }
+    .footer-brand p {
+      font-size: 14px;
+      color: var(--gray);
+      line-height: 1.6;
+      margin-top: 16px;
+      max-width: 280px;
+    }
+    .footer-socials {
+      display: flex;
+      gap: 12px;
+      margin-top: 24px;
+    }
+    .social-btn {
+      width: 36px;
+      height: 36px;
+      border: 1px solid #333;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 16px;
+      cursor: pointer;
+      transition: border-color 0.2s;
+      text-decoration: none;
+    }
+    .social-btn:hover { border-color: var(--green); }
+    .footer-col h4 {
+      font-family: 'Barlow Condensed', sans-serif;
+      font-weight: 700;
+      font-size: 13px;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      margin-bottom: 20px;
+    }
+    .footer-col ul { list-style: none; }
+    .footer-col ul li {
+      margin-bottom: 10px;
+    }
+    .footer-col ul li a {
+      color: var(--gray);
+      text-decoration: none;
+      font-size: 14px;
+      transition: color 0.2s;
+    }
+    .footer-col ul li a:hover { color: var(--white); }
+    .footer-bottom {
+      max-width: 1400px;
+      margin: 28px auto 0;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .footer-bottom p { font-size: 12px; color: var(--gray); }
+    .footer-payment {
+      display: flex;
+      gap: 8px;
+      align-items: center;
+    }
+    .pay-badge {
+      background: #1a1a1a;
+      border: 1px solid #2a2a2a;
+      padding: 4px 10px;
+      font-size: 11px;
+      color: var(--gray);
+      font-weight: 600;
+    }
+
+    /* ── FLOATING BUY BUTTON (mobile) ── */
+    .float-buy {
+      display: none;
+      position: fixed;
+      bottom: 20px;
+      left: 50%;
+      transform: translateX(-50%);
+      z-index: 999;
+      background: var(--green);
+      color: var(--dark);
+      font-family: 'Barlow Condensed', sans-serif;
+      font-weight: 800;
+      font-size: 15px;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      padding: 16px 36px;
+      text-decoration: none;
+      box-shadow: 0 8px 32px rgba(0,200,83,0.4);
+      white-space: nowrap;
+    }
+    @media (max-width: 768px) {
+      .float-buy { display: block; }
+    }
+
+    /* ── MP BADGE ── */
+    .mp-badge {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      margin-top: 10px;
+      font-size: 11px;
+      color: var(--gray);
+    }
+    .mp-badge span {
+      background: #009ee3;
+      color: #fff;
+      font-weight: 700;
+      font-size: 10px;
+      padding: 2px 7px;
+      letter-spacing: 1px;
+    }
+    @media (max-width: 900px) {
+      nav { padding: 0 20px; }
+      .nav-links { display: none; }
+      .hero { padding: 60px 24px; }
+      .hero h1 { font-size: clamp(48px, 12vw, 80px); }
+      .copa-banner { padding: 48px 24px; }
+      .copa-inner { grid-template-columns: 1fr; gap: 40px; }
+      .copa-flags { grid-template-columns: repeat(4, 1fr); }
+      .product-grid { grid-template-columns: repeat(2, 1fr); padding: 0 20px 60px; }
+      .categories { grid-template-columns: 1fr 1fr; grid-template-rows: auto; padding: 40px 20px; }
+      .cat-card:first-child { grid-row: auto; grid-column: 1 / 3; }
+      .trust-inner { grid-template-columns: repeat(2, 1fr); }
+      .footer-grid { grid-template-columns: 1fr 1fr; gap: 32px; }
+      .section-header { padding: 60px 20px 32px; }
+    }
+
+    @media (max-width: 600px) {
+      .hero-stats { flex-wrap: wrap; gap: 24px; }
+      .product-grid { grid-template-columns: 1fr; }
+      .newsletter-form { flex-direction: column; }
+      .trust-inner { grid-template-columns: 1fr; }
+      .footer-grid { grid-template-columns: 1fr; }
+      .copa-flags { grid-template-columns: repeat(2, 1fr); }
+    }
+
+    /* ── ANIMATION ENTRANCE ── */
+    .fade-up {
+      opacity: 0;
+      transform: translateY(30px);
+      transition: opacity 0.6s, transform 0.6s;
+    }
+    .fade-up.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  </style>
+</head>
+<body>
+
+<!-- Announcement Bar -->
+<div class="announcement">
+  <div class="announcement-inner">
+    <span>🏆 COPA DO MUNDO 2026 — PRÉ-VENDA ABERTA</span>
+    <span>🚚 FRETE GRÁTIS ACIMA DE R$ 199</span>
+    <span>🇧🇷 CAMISAS OFICIAIS E RETRÔ</span>
+    <span>⚽ MAIS DE 50 SELEÇÕES DISPONÍVEIS</span>
+    <span>💳 PARCELAMENTO EM ATÉ 12X SEM JUROS</span>
+    <span>🏆 COPA DO MUNDO 2026 — PRÉ-VENDA ABERTA</span>
+    <span>🚚 FRETE GRÁTIS ACIMA DE R$ 199</span>
+    <span>⚽ MAIS DE 50 SELEÇÕES DISPONÍVEIS</span>
+    <span>💳 PARCELAMENTO EM ATÉ 12X SEM JUROS</span>
+  </div>
+</div>
+
+<!-- Nav -->
+<nav>
+  <div class="logo">
+    Camisas<span>.</span><em>Copa</em>
+  </div>
+  <ul class="nav-links">
+    <li><a href="#selecoes">Seleções</a></li>
+    <li><a href="#copa">Copa 2026</a></li>
+    <li><a href="#times">Times</a></li>
+    <li><a href="#retro">Retrô</a></li>
+    <li><a href="#novidades">Novidades</a></li>
+  </ul>
+  <div class="nav-right">
+    <a href="https://link.mercadopago.com.br/camisasdeselecoes" target="_blank" class="btn-cart">
+      🛒 COMPRAR AGORA
+    </a>
+  </div>
+</nav>
+
+<!-- Hero -->
+<section class="hero">
+  <div class="hero-bg"></div>
+  <div class="hero-grid"></div>
+  <div class="hero-year">2026</div>
+
+  <div class="hero-badge">⚽ Copa do Mundo 2026 — Pré-venda</div>
+  <h1>
+    <span class="line1">VISTA</span><br>
+    <span class="line2">SUA</span><br>
+    <span class="line3">NAÇÃO</span>
+  </h1>
+  <p class="hero-sub">
+    As melhores camisas de seleções e times do mundo. Coleções exclusivas para a Copa do Mundo 2026 com entrega para todo o Brasil.
+  </p>
+  <div class="hero-ctas">
+    <a href="#copa" class="btn-primary">Ver Coleção Copa</a>
+    <a href="#selecoes" class="btn-secondary">Todas as Seleções</a>
+  </div>
+
+  <div class="hero-stats">
+    <div>
+      <div class="stat-num">50+</div>
+      <div class="stat-label">Seleções</div>
+    </div>
+    <div>
+      <div class="stat-num">200+</div>
+      <div class="stat-label">Produtos</div>
+    </div>
+    <div>
+      <div class="stat-num">12x</div>
+      <div class="stat-label">Sem juros</div>
+    </div>
+    <div>
+      <div class="stat-num">48h</div>
+      <div class="stat-label">Entrega</div>
+    </div>
+  </div>
+</section>
+
+<!-- Brands Strip -->
+<div class="brands-strip">
+  <span class="brands-label">Marcas</span>
+  <div class="brands-logos">
+    <span class="brand-logo">Nike</span>
+    <span class="brand-logo">Adidas</span>
+    <span class="brand-logo">Puma</span>
+    <span class="brand-logo">New Balance</span>
+    <span class="brand-logo">Hummel</span>
+    <span class="brand-logo">Umbro</span>
+    <span class="brand-logo">Errea</span>
+    <span class="brand-logo">Nike</span>
+    <span class="brand-logo">Adidas</span>
+    <span class="brand-logo">Puma</span>
+    <span class="brand-logo">New Balance</span>
+    <span class="brand-logo">Hummel</span>
+    <span class="brand-logo">Umbro</span>
+    <span class="brand-logo">Errea</span>
+  </div>
+</div>
+
+<!-- Copa do Mundo Banner -->
+<section id="copa" class="copa-banner">
+  <div class="copa-inner">
+    <div>
+      <p class="copa-label">🏆 Coleção Especial</p>
+      <h2 class="copa-title">
+        COPA DO<br>
+        <span>MUNDO</span><br>
+        2026
+      </h2>
+      <p class="copa-desc">
+        Estados Unidos, México e Canadá. 48 seleções. Um torneio. Vista as cores da sua nação com as camisas oficiais e as melhores releituras da Copa do Mundo de 2026. Pré-venda já disponível.
+      </p>
+      <a href="#selecoes" class="copa-cta">→ Explorar Coleção</a>
+    </div>
+    <div>
+      <div class="copa-flags">
+        <div class="flag-card"><span class="flag-emoji">🇧🇷</span><span class="flag-name">Brasil</span></div>
+        <div class="flag-card"><span class="flag-emoji">🇦🇷</span><span class="flag-name">Argentina</span></div>
+        <div class="flag-card"><span class="flag-emoji">🇫🇷</span><span class="flag-name">França</span></div>
+        <div class="flag-card"><span class="flag-emoji">🇩🇪</span><span class="flag-name">Alemanha</span></div>
+        <div class="flag-card"><span class="flag-emoji">🏴󠁧󠁢󠁥󠁮󠁧󠁿</span><span class="flag-name">Inglaterra</span></div>
+        <div class="flag-card"><span class="flag-emoji">🇪🇸</span><span class="flag-name">Espanha</span></div>
+        <div class="flag-card"><span class="flag-emoji">🇵🇹</span><span class="flag-name">Portugal</span></div>
+        <div class="flag-card"><span class="flag-emoji">🇳🇱</span><span class="flag-name">Holanda</span></div>
+        <div class="flag-card"><span class="flag-emoji">🇺🇸</span><span class="flag-name">EUA</span></div>
+        <div class="flag-card"><span class="flag-emoji">🇲🇽</span><span class="flag-name">México</span></div>
+        <div class="flag-card"><span class="flag-emoji">🇨🇦</span><span class="flag-name">Canadá</span></div>
+        <div class="flag-card"><span class="flag-emoji">🇺🇾</span><span class="flag-name">Uruguai</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Produtos Destaque -->
+<section id="selecoes">
+  <div class="section-header fade-up">
+    <p class="section-eyebrow">⚽ Mais Vendidos</p>
+    <h2 class="section-title">SELEÇÕES <span class="outline">EM ALTA</span></h2>
+  </div>
+
+  <div class="product-grid">
+
+    <div class="product-card fade-up">
+      <div class="product-img-wrap">
+        🇧🇷
+        <div class="product-badge copa">Copa 2026</div>
+      </div>
+      <div class="product-info">
+        <p class="product-country">Brasil</p>
+        <p class="product-name">Camisa Oficial Brasil I — 2026</p>
+        <div class="product-price-row">
+          <span class="product-price">R$ 289,90</span>
+          <span class="product-old-price">R$ 349,90</span>
+        </div>
+        <div class="product-sizes">
+          <button class="size-btn">PP</button>
+          <button class="size-btn">P</button>
+          <button class="size-btn">M</button>
+          <button class="size-btn">G</button>
+          <button class="size-btn">GG</button>
+        </div>
+        <a href="https://link.mercadopago.com.br/camisasdeselecoes" target="_blank" class="btn-add" style="display:block;text-align:center;text-decoration:none;">🛒 Comprar — Mercado Pago</a><div class="mp-badge"><span>MERCADO PAGO</span> PIX · Cartão · Boleto</div>
+      </div>
+    </div>
+
+    <div class="product-card fade-up">
+      <div class="product-img-wrap">
+        🇦🇷
+        <div class="product-badge novo">Novo</div>
+      </div>
+      <div class="product-info">
+        <p class="product-country">Argentina</p>
+        <p class="product-name">Camisa Oficial Argentina I — 2026</p>
+        <div class="product-price-row">
+          <span class="product-price">R$ 279,90</span>
+        </div>
+        <div class="product-sizes">
+          <button class="size-btn">PP</button>
+          <button class="size-btn">P</button>
+          <button class="size-btn">M</button>
+          <button class="size-btn">G</button>
+          <button class="size-btn">GG</button>
+        </div>
+        <a href="https://link.mercadopago.com.br/camisasdeselecoes" target="_blank" class="btn-add" style="display:block;text-align:center;text-decoration:none;">🛒 Comprar — Mercado Pago</a><div class="mp-badge"><span>MERCADO PAGO</span> PIX · Cartão · Boleto</div>
+      </div>
+    </div>
+
+    <div class="product-card fade-up">
+      <div class="product-img-wrap">
+        🇫🇷
+        <div class="product-badge">-20%</div>
+      </div>
+      <div class="product-info">
+        <p class="product-country">França</p>
+        <p class="product-name">Camisa Oficial França I — 2026</p>
+        <div class="product-price-row">
+          <span class="product-price">R$ 259,90</span>
+          <span class="product-old-price">R$ 319,90</span>
+        </div>
+        <div class="product-sizes">
+          <button class="size-btn">PP</button>
+          <button class="size-btn">P</button>
+          <button class="size-btn">M</button>
+          <button class="size-btn">G</button>
+          <button class="size-btn">GG</button>
+        </div>
+        <a href="https://link.mercadopago.com.br/camisasdeselecoes" target="_blank" class="btn-add" style="display:block;text-align:center;text-decoration:none;">🛒 Comprar — Mercado Pago</a><div class="mp-badge"><span>MERCADO PAGO</span> PIX · Cartão · Boleto</div>
+      </div>
+    </div>
+
+    <div class="product-card fade-up">
+      <div class="product-img-wrap">
+        🇵🇹
+        <div class="product-badge novo">Novo</div>
+      </div>
+      <div class="product-info">
+        <p class="product-country">Portugal</p>
+        <p class="product-name">Camisa Oficial Portugal I — 2026</p>
+        <div class="product-price-row">
+          <span class="product-price">R$ 269,90</span>
+        </div>
+        <div class="product-sizes">
+          <button class="size-btn">PP</button>
+          <button class="size-btn">P</button>
+          <button class="size-btn">M</button>
+          <button class="size-btn">G</button>
+          <button class="size-btn">GG</button>
+        </div>
+        <a href="https://link.mercadopago.com.br/camisasdeselecoes" target="_blank" class="btn-add" style="display:block;text-align:center;text-decoration:none;">🛒 Comprar — Mercado Pago</a><div class="mp-badge"><span>MERCADO PAGO</span> PIX · Cartão · Boleto</div>
+      </div>
+    </div>
+
+    <div class="product-card fade-up">
+      <div class="product-img-wrap">
+        🏴󠁧󠁢󠁥󠁮󠁧󠁿
+      </div>
+      <div class="product-info">
+        <p class="product-country">Inglaterra</p>
+        <p class="product-name">Camisa Oficial Inglaterra I — 2026</p>
+        <div class="product-price-row">
+          <span class="product-price">R$ 279,90</span>
+        </div>
+        <div class="product-sizes">
+          <button class="size-btn">PP</button>
+          <button class="size-btn">P</button>
+          <button class="size-btn">M</button>
+          <button class="size-btn">G</button>
+          <button class="size-btn">GG</button>
+        </div>
+        <a href="https://link.mercadopago.com.br/camisasdeselecoes" target="_blank" class="btn-add" style="display:block;text-align:center;text-decoration:none;">🛒 Comprar — Mercado Pago</a><div class="mp-badge"><span>MERCADO PAGO</span> PIX · Cartão · Boleto</div>
+      </div>
+    </div>
+
+    <div class="product-card fade-up">
+      <div class="product-img-wrap">
+        🇩🇪
+        <div class="product-badge copa">Copa 2026</div>
+      </div>
+      <div class="product-info">
+        <p class="product-country">Alemanha</p>
+        <p class="product-name">Camisa Oficial Alemanha I — 2026</p>
+        <div class="product-price-row">
+          <span class="product-price">R$ 269,90</span>
+          <span class="product-old-price">R$ 299,90</span>
+        </div>
+        <div class="product-sizes">
+          <button class="size-btn">PP</button>
+          <button class="size-btn">P</button>
+          <button class="size-btn">M</button>
+          <button class="size-btn">G</button>
+          <button class="size-btn">GG</button>
+        </div>
+        <a href="https://link.mercadopago.com.br/camisasdeselecoes" target="_blank" class="btn-add" style="display:block;text-align:center;text-decoration:none;">🛒 Comprar — Mercado Pago</a><div class="mp-badge"><span>MERCADO PAGO</span> PIX · Cartão · Boleto</div>
+      </div>
+    </div>
+
+    <div class="product-card fade-up">
+      <div class="product-img-wrap">
+        🇧🇷
+        <div class="product-badge">Retrô</div>
+      </div>
+      <div class="product-info">
+        <p class="product-country">Brasil</p>
+        <p class="product-name">Camisa Retrô Brasil — Copa 2002</p>
+        <div class="product-price-row">
+          <span class="product-price">R$ 199,90</span>
+        </div>
+        <div class="product-sizes">
+          <button class="size-btn">PP</button>
+          <button class="size-btn">P</button>
+          <button class="size-btn">M</button>
+          <button class="size-btn">G</button>
+          <button class="size-btn">GG</button>
+        </div>
+        <a href="https://link.mercadopago.com.br/camisasdeselecoes" target="_blank" class="btn-add" style="display:block;text-align:center;text-decoration:none;">🛒 Comprar — Mercado Pago</a><div class="mp-badge"><span>MERCADO PAGO</span> PIX · Cartão · Boleto</div>
+      </div>
+    </div>
+
+    <div class="product-card fade-up">
+      <div class="product-img-wrap">
+        🇪🇸
+        <div class="product-badge novo">Novo</div>
+      </div>
+      <div class="product-info">
+        <p class="product-country">Espanha</p>
+        <p class="product-name">Camisa Oficial Espanha I — 2026</p>
+        <div class="product-price-row">
+          <span class="product-price">R$ 279,90</span>
+        </div>
+        <div class="product-sizes">
+          <button class="size-btn">PP</button>
+          <button class="size-btn">P</button>
+          <button class="size-btn">M</button>
+          <button class="size-btn">G</button>
+          <button class="size-btn">GG</button>
+        </div>
+        <a href="https://link.mercadopago.com.br/camisasdeselecoes" target="_blank" class="btn-add" style="display:block;text-align:center;text-decoration:none;">🛒 Comprar — Mercado Pago</a><div class="mp-badge"><span>MERCADO PAGO</span> PIX · Cartão · Boleto</div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- Categorias -->
+<section>
+  <div class="section-header fade-up">
+    <p class="section-eyebrow">🗂️ Categorias</p>
+    <h2 class="section-title">EXPLORE <span class="outline">POR ESTILO</span></h2>
+  </div>
+  <div class="categories">
+    <div class="cat-card cat-card-1">
+      <div class="cat-bg">🏆</div>
+      <p class="cat-eyebrow">Coleção Principal</p>
+      <p class="cat-name">Seleções Copa 2026</p>
+      <span class="cat-arrow">→</span>
+    </div>
+    <div class="cat-card cat-card-2">
+      <div class="cat-bg">🎽</div>
+      <p class="cat-eyebrow">Uniformes</p>
+      <p class="cat-name">Times Europeus</p>
+      <span class="cat-arrow">→</span>
+    </div>
+    <div class="cat-card cat-card-3">
+      <div class="cat-bg">⭐</div>
+      <p class="cat-eyebrow">Série A</p>
+      <p class="cat-name">Times Brasileiros</p>
+      <span class="cat-arrow">→</span>
+    </div>
+    <div class="cat-card cat-card-4">
+      <div class="cat-bg">📼</div>
+      <p class="cat-eyebrow">Edição Especial</p>
+      <p class="cat-name">Coleção Retrô</p>
+      <span class="cat-arrow">→</span>
+    </div>
+    <div class="cat-card cat-card-5">
+      <div class="cat-bg">🌎</div>
+      <p class="cat-eyebrow">Sul-Americano</p>
+      <p class="cat-name">CONMEBOL</p>
+      <span class="cat-arrow">→</span>
+    </div>
+  </div>
+</section>
+
+<!-- Trust Band -->
+<div class="trust-band fade-up">
+  <div class="trust-inner">
+    <div class="trust-item">
+      <span class="trust-icon">🚚</span>
+      <div>
+        <p class="trust-title">Frete Grátis</p>
+        <p class="trust-desc">Em compras acima de R$199 para todo o Brasil</p>
+      </div>
+    </div>
+    <div class="trust-item">
+      <span class="trust-icon">🔄</span>
+      <div>
+        <p class="trust-title">Troca Fácil</p>
+        <p class="trust-desc">30 dias para trocar sem burocracia</p>
+      </div>
+    </div>
+    <div class="trust-item">
+      <span class="trust-icon">🔒</span>
+      <div>
+        <p class="trust-title">Pagamento Seguro</p>
+        <p class="trust-desc">PIX, cartão, boleto — 12x sem juros</p>
+      </div>
+    </div>
+    <div class="trust-item">
+      <span class="trust-icon">✅</span>
+      <div>
+        <p class="trust-title">Produto Garantido</p>
+        <p class="trust-desc">Qualidade verificada antes do envio</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Newsletter -->
+<section class="newsletter">
+  <div class="newsletter-inner">
+    <h2>GARANTA<br>ANTES DE TODOS</h2>
+    <p>Cadastre seu e-mail e receba acesso antecipado às pré-vendas da Copa 2026 e ofertas exclusivas.</p>
+    <div class="newsletter-form">
+      <input type="email" placeholder="seu@email.com">
+      <button type="button">Quero acesso</button>
+    </div>
+    <p class="newsletter-small">Sem spam. Apenas lançamentos e ofertas de verdade.</p>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer>
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <div class="logo" style="font-size:20px;">Camisas<span>.</span><em>Copa</em></div>
+      <p>A maior seleção de camisas de seleções e times do Brasil. Coleções oficiais, retrô e especiais para a Copa do Mundo 2026.</p>
+      <div class="footer-socials">
+        <a href="#" class="social-btn">📘</a>
+        <a href="#" class="social-btn">📸</a>
+        <a href="#" class="social-btn">🐦</a>
+        <a href="#" class="social-btn">📱</a>
+      </div>
+    </div>
+    <div class="footer-col">
+      <h4>Seleções</h4>
+      <ul>
+        <li><a href="#">Brasil</a></li>
+        <li><a href="#">Argentina</a></li>
+        <li><a href="#">Portugal</a></li>
+        <li><a href="#">França</a></li>
+        <li><a href="#">Alemanha</a></li>
+        <li><a href="#">Todas as Seleções</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Ajuda</h4>
+      <ul>
+        <li><a href="#">Guia de Tamanhos</a></li>
+        <li><a href="#">Rastrear Pedido</a></li>
+        <li><a href="#">Trocas e Devoluções</a></li>
+        <li><a href="#">FAQ</a></li>
+        <li><a href="#">Contato</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Empresa</h4>
+      <ul>
+        <li><a href="#">Sobre Nós</a></li>
+        <li><a href="#">Blog</a></li>
+        <li><a href="#">Afiliados</a></li>
+        <li><a href="#">Política de Privacidade</a></li>
+        <li><a href="#">Termos de Uso</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>© 2026 CAMISASDESELECOESETIMES.COM.BR — Todos os direitos reservados</p>
+    <div class="footer-payment">
+      <span class="pay-badge">PIX</span>
+      <span class="pay-badge">VISA</span>
+      <span class="pay-badge">MASTER</span>
+      <span class="pay-badge">BOLETO</span>
+    </div>
+  </div>
+</footer>
+
+<!-- Floating buy button (mobile) -->
+<a href="https://link.mercadopago.com.br/camisasdeselecoes" target="_blank" class="float-buy">
+  🛒 Comprar Agora
+</a>
+
+<script>
+  // Scroll fade-in
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(el => {
+      if (el.isIntersecting) {
+        el.target.classList.add('visible');
+      }
+    });
+  }, { threshold: 0.1 });
+
+  document.querySelectorAll('.fade-up').forEach(el => observer.observe(el));
+
+  // Size button toggle
+  document.querySelectorAll('.size-btn').forEach(btn => {
+    btn.addEventListener('click', () => {
+      const siblings = btn.parentElement.querySelectorAll('.size-btn');
+      siblings.forEach(s => s.style.cssText = '');
+      btn.style.cssText = 'border-color: var(--green); color: var(--green); background: rgba(0,200,83,0.1);';
+    });
+  });
+
+  // MP button hover feedback
+  document.querySelectorAll('.btn-add').forEach(btn => {
+    btn.addEventListener('mouseenter', () => {
+      btn.style.background = 'var(--gold)';
+    });
+    btn.addEventListener('mouseleave', () => {
+      btn.style.background = '';
+    });
+  });
+
+  // Flag card click
+  document.querySelectorAll('.flag-card').forEach(card => {
+    card.addEventListener('click', () => {
+      const name = card.querySelector('.flag-name').textContent;
+      document.querySelector('#selecoes').scrollIntoView({ behavior: 'smooth' });
+    });
+  });
+</script>
+</body>
+</html>
